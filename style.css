@@ -1,0 +1,55 @@
+body{
+  border: 2px solid black;
+  font-family: Comic Sans MS;
+  display: flex;
+  flex-direction: column;
+  width: 748px;
+  
+}
+
+
+
+.id{
+  border: 2px solid black;
+  background-color: yellow;
+}
+
+div > div:nth-child(2):not(div.id){
+  height: 50px;
+  border: 2px solid black;
+  display: flex;
+  flex-direction: row-reverse;
+}
+
+span.class{
+  position: fixed;
+  top: 60px;
+  font-style: italic;
+}
+
+.class span{
+  float: right;
+}
+
+.class .id{
+  width: fit-content;
+}
+.class{
+  position: relative;
+}
+#class{
+  border: 2px solid black;
+  position: absolute;
+  top: 0;
+  left: 26px;
+  width: 664px;
+}
+
+#H{
+  border: 2px solid black;
+  text-align: right;
+  position: relative;
+  width: 33.3%;
+  margin-left: 33.3%;
+}
+
